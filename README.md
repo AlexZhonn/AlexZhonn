@@ -1,6 +1,6 @@
 # ⚡️ About me:
 - 🎸 Learning guitar
-- 💪 Working out (4 months and counting)
+- 💪 Working out (7 months and counting)
 - ⛪ Building the [Gainesville Chinese Christian Church](http://gcccfl.org) website with Payload CMS
 - ☸️ Currently learning DevOps — Kubernetes, CI/CD, etc.
 - 🔧 Embedded systems
