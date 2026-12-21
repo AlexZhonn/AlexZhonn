@@ -1,8 +1,7 @@
-<h1 align="center">Hey, I'm Alex 👋</h1>
+<h1 align="center">Hey, I'm Zhuen aka Alex 👋</h1>
 
 <p align="center">
-  Computer Engineering @ University of Florida<br>
-  Building meaningful software, one commit at a time.
+  Computer Engineering @ University of Florida
 </p>
 
 <p align="center">
@@ -103,7 +102,6 @@ that makes a difference.
 ![LangGraph](https://img.shields.io/badge/LangGraph-24292e?style=flat-square&logo=langgraph&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24292e?style=flat-square&logo=tauri&logoColor=FFC131)
 
----
 
 <p align="center">
   <i>Fun Fact: I have 5000 hours game time in FPS category/i>
