@@ -13,7 +13,12 @@
 - 🎸 Learning guitar
 - 💪 Working out — 7 months and counting
 - ⛪ Building the [Gainesville Chinese Christian Church](http://gcccfl.org) website with Payload CMS
-- ☸️ Currently learning DevOps — Kubernetes, CI/CD, etc.
+- ☸️ Currently learning:
+    - DevOps: K8s, CI/CD, etc.
+    - System Design
+    - AI Agent Development
+    - Rust
+    - DSA with LeetCode: https://leetcode.com/u/Alex_Zhonn/
 - 🔧 Embedded systems
 
 ## 📱 Socials
